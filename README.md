@@ -1,4 +1,4 @@
-# MLops
+# Feast
 # CSE Graduate Employability Skill Gap Analysis
 
 ## 📌 Project Overview
